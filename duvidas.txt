@@ -1,0 +1,2 @@
+1- Funções dentro de variáveis?
+2- Posso abrir um novo escopo no JS apenas abrindo chaves {}?
