@@ -1,3 +1,4 @@
 1- Funções dentro de variáveis?
 2- Posso abrir um novo escopo no JS apenas abrindo chaves {}?
 3- Posso realizar operações aritméticas entre variáveis dos tipos string e number?
+4- Como funciona o hoisting?
